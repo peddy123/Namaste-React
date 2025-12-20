@@ -1,0 +1,30 @@
+Code Ready to production
+
+Minify fles
+Optimize files
+scaffold code
+
+Package.json is configuration file for npmnpm
+Two types or packages or dependency
+Dev dependency
+Normal dependency
+
+tilde and caret for package version for major and latest version 
+Transitive dependencies
+
+
+#Parcel-bundler pacakage in react 
+Dev Build
+Local Server
+HMR - Hot Module Replacement
+File Watching Algorithm written in c++
+Caching - Faster Build
+Image Optimization
+Minification
+Bundling
+Compressing
+Consistent hashing
+Code Splitting
+Differential Bundling
+
+

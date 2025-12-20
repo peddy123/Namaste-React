@@ -1,0 +1,34 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "This is Namaste React by Akshay Saini",
+  "keywords": [
+    "namaste",
+    "react",
+    "pardeep",
+    "kumar"
+  ],
+  "homepage": "https://github.com/peddy123/Namaste-React#readme",
+  "bugs": {
+    "url": "https://github.com/peddy123/Namaste-React/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/peddy123/Namaste-React.git"
+  },
+  "license": "ISC",
+  "author": "PardeepKum",
+  "type": "commonjs",
+  
+  
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  }
+}
